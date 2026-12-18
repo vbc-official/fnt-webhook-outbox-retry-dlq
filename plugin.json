@@ -1,0 +1,17 @@
+{
+  "name": "fnt-webhook-outbox-retry-dlq",
+  "displayName": "Thiết kế hàng đợi Outbox Pattern, Retry và Dead-Letter Queue cho Webhook",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/fnt-webhook-outbox-retry-dlq",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Thiết kế hàng đợi Outbox Pattern, Retry và Dead-Letter Queue cho Webhook - Thiết kế hệ thống gửi và nhận Webhook tin cậy cao sử dụng Transactional Outbox | AI Skill Fintech Việt Nam",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill fnt-webhook-outbox-retry-dlq cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho fnt-webhook-outbox-retry-dlq"
+  ]
+}
